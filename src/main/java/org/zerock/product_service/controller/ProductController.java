@@ -14,7 +14,8 @@ public class ProductController {
             "Product",
             "Service",
             "Updated",
-            "Updated 2"
+            "Updated 2",
+            "Updated 3"
         };
     }
     
