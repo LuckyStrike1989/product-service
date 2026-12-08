@@ -23,7 +23,7 @@ spec:
    spec:
      containers:
        - name: product-service
-         image: luckystrike1989/product-service:sha-640086c
+         image: luckystrike1989/product-service:sha-5614bb7
          imagePullPolicy: Always
          ports:
            - containerPort: 8081
